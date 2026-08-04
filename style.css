@@ -1,0 +1,99 @@
+/* =========================
+   1. GENERAL PAGE
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    color: white;
+    text-align: center;
+    padding-top: 80px;
+}
+
+
+/* =========================
+   2. WEBSITE TITLE
+   ========================= */
+
+h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================
+   3. NAVIGATION
+   ========================= */
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 70px;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+li a:hover {
+    background: white;
+    color: #764ba2;
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   4. MAIN CONTENT
+   ========================= */
+
+h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+
+/* =========================
+   5. BUTTON
+   ========================= */
+
+button {
+    border: none;
+    background: white;
+    color: #764ba2;
+    padding: 16px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
